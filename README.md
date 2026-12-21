@@ -6,12 +6,14 @@ It is read-only. It changes no settings; it prints the change for you to make.
 
 ## Install
 
-As a Claude Code plugin, from this folder as its own marketplace:
+As a Claude Code plugin, from the `lqvu-zen` marketplace:
 
 ```
-/plugin marketplace add d:\Projects\prune
-/plugin install prune@prune
+/plugin marketplace add lqvu-zen/workbench
+/plugin install prune@lqvu-zen
 ```
+
+This repo is also a marketplace of its own: `/plugin marketplace add lqvu-zen/prune`, then `/plugin install prune@prune`.
 
 Then ask "what can I disable?" or run `/prune:unused`.
 
@@ -52,3 +54,7 @@ python -m unittest discover -s tests
 ```
 
 The tests build throwaway `~/.claude` folders with fake transcripts; they never read yours.
+
+## License
+
+MIT, see `LICENSE`.
