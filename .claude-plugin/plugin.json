@@ -1,0 +1,8 @@
+{
+  "name": "prune",
+  "version": "0.1.0",
+  "description": "Find the skills, agents, MCP servers and plugins your Claude Code sessions load but never use, with what each costs per session and how to switch it off. Read-only.",
+  "author": {
+    "name": "Vu Le-Quang"
+  }
+}

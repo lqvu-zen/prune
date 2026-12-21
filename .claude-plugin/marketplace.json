@@ -1,0 +1,13 @@
+{
+  "name": "prune",
+  "owner": {
+    "name": "Vu Le-Quang"
+  },
+  "plugins": [
+    {
+      "name": "prune",
+      "source": "./",
+      "description": "Find the skills, agents, MCP servers and plugins your sessions load but never use."
+    }
+  ]
+}
